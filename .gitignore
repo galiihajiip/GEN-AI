@@ -57,8 +57,3 @@ app.py
 # Claude local settings
 .claude/
 
-# Reference / sample submissions (tidak perlu di-commit)
-Proyek-Image-Generation-main/
-
-# Temporary analysis / helper scripts
-*.py
